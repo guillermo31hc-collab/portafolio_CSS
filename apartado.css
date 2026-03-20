@@ -1,0 +1,119 @@
+
+
+:root{
+    --color1:rgb(255, 0, 0);
+    --color2:rgba(255, 0, 0, 0.401);
+    --color3:rgba(255, 0, 0, 0);
+    --color4:rgba(255, 0, 0, 0);
+    --color5:rgba(255, 0, 0, 0);
+    --degradado1:linear-gradient(45deg, var(var(--color1)));
+
+}
+ 
+img, video{
+
+    max-width: 100%;
+}
+
+
+.artedewilliams{
+
+    color: var(--color1);
+}
+
+.gmail{
+    color: var(--color1);
+}
+
+.insta{
+    color: var(--color1);
+}
+
+.telefono{
+    color: var(--color1);
+}
+body{
+    font-family: Lexend, sans-serif;
+    margin: 0;
+    padding:0;
+
+    margin-top: 0;
+    
+   
+}
+.texto{
+    padding: 2rem;
+    margin-top: 0;
+}
+.dibujos{
+    display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+}
+
+.titulo1{
+    color: var(--color1);
+}
+.WillLandposter{
+    background:var(--degradado1), url(img/WillLand.poster\ -\ copia\ -\ copia.png);
+    
+}
+
+.boton1{
+    text-decoration: none;
+    background-color: var(--color1);
+    padding: 10px;
+    color: white;
+}
+.boton2{
+text-decoration: none;
+    background-color: var(--color1);
+    padding: 10px;
+    padding-right: 100%;
+    left: 0;
+    color: white;
+    position: fixed;
+}
+.animaciones{
+      display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+}
+.noa{
+    color: var(--color1);
+}
+
+.fondo{
+    color:var(--color1);
+}
+
+.boca{
+    color: var(--color1);
+}
+
+.dibus{
+
+    padding: 2rem;
+     display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+}
+
+.border{
+
+border: 5px solid var(--color1);
+}
+
+.border2{
+   border: 5px solid var(--color1); 
+}
+
+.boton2:hover{
+
+    font-weight: 1000;
+}
+
+.boton1:hover{
+    font-weight: 600;
+    padding: 1rem;
+}
